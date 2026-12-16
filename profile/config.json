@@ -1,0 +1,98 @@
+{
+  "profile": {
+    "github_username": "nitin864",
+    "name": "Nitin",
+    "role": "Backend & Software Engineer building scalable systems, APIs, and aerospace software",
+    "location": "Kolkata, India",
+    "avatar": "profile/avtar.jpg"
+  },
+  "about": [
+    {
+      "message": "Building AeroSentinel, an aerospace predictive-maintenance ML system using Python and FastAPI.",
+      "date": "2026-12"
+    },
+    {
+      "message": "Learning Java, Spring Boot, DSA, backend architecture, and machine learning fundamentals.",
+      "date": "2026-10"
+    },
+    {
+      "message": "Delivered backend APIs, persistence features, and integrations during my Accesco Living internship.",
+      "date": "2026-08"
+    },
+    {
+      "message": "Started programming in school; 3–4 years of hands-on development experience.",
+      "date": "2022-04"
+    }
+  ],
+  "stack": [
+    "Java",
+    "Spring Boot",
+    "Python",
+    "FastAPI",
+    "JavaScript",
+    "TypeScript",
+    "Node.js",
+    "Express.js",
+    "React",
+    "PostgreSQL",
+    "MongoDB",
+    "Firebase",
+    "Docker",
+    "Linux",
+    "Git",
+    "Kafka"
+  ],
+  "projects": [
+    {
+      "name": "AeroSentinel",
+      "link": "",
+      "description": "Aerospace predictive-maintenance research project focused on remaining useful life estimation and anomaly detection.",
+      "language": "Python",
+      "tags": ["Machine Learning", "FastAPI", "Aerospace"]
+    },
+    {
+      "name": "OrbitShield",
+      "link": "https://github.com/nitin864/Orbital-Risk-Engine",
+      "description": "Satellite conjunction detection engine using orbital propagation and spatial filtering to identify potential collision risks.",
+      "language": "Python",
+      "tags": ["FastAPI", "SGP4", "Orbital Mechanics"]
+    },
+    {
+      "name": "Kernox",
+      "link": "https://github.com/nitin864/kernox",
+      "description": "Linux desktop automation application built with Tauri, Rust, and React for generating and managing shell and cron tasks.",
+      "language": "TypeScript",
+      "tags": ["Tauri", "Rust", "Automation"]
+    },
+    {
+      "name": "WorkSpaceDev",
+      "link": "https://github.com/nitin864/WorkSpaceDev",
+      "description": "Collaborative project management platform with organization workspaces, role-based access control, and real-time updates.",
+      "language": "JavaScript",
+      "tags": ["Node.js", "MongoDB", "Socket.IO"]
+    }
+  ],
+  "links": {
+    "github": "https://github.com/nitin864",
+    "linkedin": "https://www.linkedin.com/in/nitin864",
+    "email": "rajnitin793@gmail.com",
+    "portfolio": "https://nitin-theta.vercel.app/"
+  },
+  "colors": {
+    "light": {
+      "card": "#FBF3EC",
+      "border": "#EAD3CC",
+      "text": "#1E0B0C",
+      "secondary": "#7A5E5A",
+      "squares": ["#F1E2DD", "#F7C6BF", "#F08A80", "#E1141A", "#9A0B10"]
+    },
+    "dark": {
+      "card": "#140A0B",
+      "border": "#2E1A1C",
+      "text": "#FBF3EC",
+      "secondary": "#A98F8B",
+      "squares": ["#24100F", "#5A0D12", "#9A1218", "#E1141A", "#FF5A5E"]
+    }
+  }
+}
+

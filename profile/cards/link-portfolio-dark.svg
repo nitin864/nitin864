@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="88" viewBox="0 0 300 88" role="img" aria-label="Portfolio — nitin-theta.vercel.app">
+  <title>Portfolio — nitin-theta.vercel.app</title>
+  <style>
+    @font-face {
+  font-family: 'JetBrains Mono';
+  font-style: normal;
+  font-weight: 400;
+  src: url('data:font/woff2;base64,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') format('woff2');
+}
+@font-face {
+  font-family: 'JetBrains Mono';
+  font-style: normal;
+  font-weight: 700;
+  src: url('data:font/woff2;base64,d09GMgABAAAAAAPoABAAAAAAB/AAAAOOAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGiIbHhxaBmA/U1RBVEwAZBEICoQcgz0LGAABNgIkAywEIAWEJgcgDAcbYQbIrgpsY/hYhfgrUqMMRVRZG+LzyjE7YQTRWlk9e7wPGCRFoJBQkQVycYmOIhQqQoYlsaPr92uLmP+5pGLYiT5OrCE6HbqHpFpJlAj9X+ZfGB7o3L8b7kBmA5pF0mhegmUjqZ8YAgWaBf77HyAWdiXl2/Onao6SiM2HAQ/GONY5dA2qpbFStxWo5GMsK36hYrlW04pjZ+K1pMN8WqAOkGRCCJlMKKpCVtR0M69lyjSzG7oV4L8gUDOSUmvHfmzPSqUAg4gli0wY9A5CBCbMFXv2r+WgG+GhAKjkStLmhwtpRXpKkXRWWQHMjlbHOsyYABJVtjn8RWZNAnCdBSrZn39nsj8xsBe0XPvdkAak5+ilQwgVCW1a0U/r8e2pSgt2HlnJtTQKbdplQoomgECCKKWnSCtA+gISMrRpE2jTbgHQZFgbFkhIy0FKKv9VatzUWFobdNoCLpj+VyPIQQeghqtwDzoBbQCkgR7tztzw4vpqW62xpaFDa39ezM9dLpw+n9VayrLiSZw5EinPapHX32SudnYFS6c8GpL1CSr1Z69X4Syc3uS5jdzVM3JbxI1DuXHj2Wf3OH2QxVw+4UxbDrWmTKo/Oz2TR76w/bTM7T67tYI79Aobp9dznz/t4YnW1SpxPMsz1KaPjpn/I0b+jTwGP01f90kc89hOi7n2rOPC34OnE5gPvU9e1vr1jUNs2gtIFDvn7uZBA7+IW7w6CKkybRubv6w8jNzlBFuri+dExREXn5pjJtiHo7YyGVXOIbRHB9TSS7aAw9YaiOdX8Ds9R6XpDAPHD6n5fp9l+PhgOzk5OdWnppGsk4OQzgy437v37YDgbWmAdpTUWrK144A5IA3OWvSEFqTRhaPrn919Q2N+V7LsHbw4Lsbg8ef+P9Qzrc4+CCUJBP84mVZ0CG8eoIVdzdMKQQ4LuEYz5qBF9JtIwHMCuStU3KW0TCaT4IGzZKJQxVPeklHo5puSiqeUGW2fCgZYpqIutFpJPzhdUKcDlVQ8pUZ1ar9Rk14sguStKDCoWJGTtsYnLi0ppcIorkKpZEVaQZkFUoBQKCE567ziSsrSkAIMExUTA2NiAqM8Fhg6dCJGSqINfbD75RtVkA1Npau4DxaheymMu4J4DwecZ1eCZMStTZ2nUFWRgpQGRfBLpio24BQhGpqktM4PqVpFtQbJo+l+aVesELSxrf0PEwjOh+L/VrgAAA==') format('woff2');
+}
+    svg {
+      font-family: 'JetBrains Mono', monospace;
+    }
+    text {
+      font-family: 'JetBrains Mono', monospace;
+    }
+    .pop {
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: sqPop 13s ease-in-out infinite backwards;
+    }
+    .fade {
+      animation: fadeItem 13s ease-in-out infinite backwards;
+    }
+    @keyframes sqPop {
+      0% { opacity: 0; transform: scale(0.35); }
+      4% { opacity: 1; transform: scale(1.08); }
+      7% { opacity: 1; transform: scale(1); }
+      80% { opacity: 1; transform: scale(1); }
+      86% { opacity: 0; transform: scale(0.35); }
+      100% { opacity: 0; transform: scale(0.35); }
+    }
+    @keyframes fadeItem {
+      0% { opacity: 0; transform: translateY(4px); }
+      5% { opacity: 1; transform: translateY(0); }
+      80% { opacity: 1; transform: translateY(0); }
+      86% { opacity: 0; transform: translateY(2px); }
+      100% { opacity: 0; transform: translateY(2px); }
+    }
+    
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation: none !important;
+        transition: none !important;
+      }
+    }
+  </style>
+  
+    <rect x="0.75" y="0.75" width="298.5" height="86.5" rx="16" fill="#140A0B" stroke="#2E1A1C" stroke-width="1.5"/>
+    <g class="pop" style="animation-delay:0.32s">
+      <rect x="20" y="20" width="48" height="48" rx="10" fill="#24100F" stroke="#2E1A1C" stroke-width="1"/>
+      <g transform="translate(31, 31) scale(1.0833)"><g fill="none" stroke="#FBF3EC" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="12" cy="12" r="9"/>
+    <path d="M3.6 9h16.8"/>
+    <path d="M3.6 15h16.8"/>
+    <path d="M12 3a13 13 0 0 0 0 18"/>
+    <path d="M12 3a13 13 0 0 1 0 18"/>
+  </g></g>
+    </g>
+    <g class="fade" style="animation-delay:0.42s">
+      <text x="82" y="40" font-size="15" font-weight="700" fill="#FBF3EC">Portfolio</text>
+      <text x="82" y="60" font-size="11.5" font-weight="400" fill="#A98F8B">nitin-theta.vercel.app</text>
+    </g>
+    <rect class="pop" style="animation-delay:0.15s" x="274" y="16" width="8" height="8" rx="1.8" fill="#5A0D12"/><rect class="pop" style="animation-delay:0.25s" x="262" y="16" width="8" height="8" rx="1.8" fill="#9A1218"/><rect class="pop" style="animation-delay:0.35s" x="250" y="16" width="8" height="8" rx="1.8" fill="#E1141A"/>
+  
+</svg>
