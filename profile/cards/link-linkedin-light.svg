@@ -52,21 +52,21 @@
     }
   </style>
   
-    <rect x="0.75" y="0.75" width="298.5" height="86.5" rx="16" fill="#FBF3EC" stroke="#EAD3CC" stroke-width="1.5"/>
+    <rect x="0.75" y="0.75" width="298.5" height="86.5" rx="16" fill="#F8F4FC" stroke="#E2D4F0" stroke-width="1.5"/>
     <g class="pop" style="animation-delay:0.16s">
-      <rect x="20" y="20" width="48" height="48" rx="10" fill="#F1E2DD" stroke="#EAD3CC" stroke-width="1"/>
-      <g transform="translate(31, 31) scale(1.0833)"><g fill="none" stroke="#1E0B0C" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+      <rect x="20" y="20" width="48" height="48" rx="10" fill="#EDE4F7" stroke="#E2D4F0" stroke-width="1"/>
+      <g transform="translate(31, 31) scale(1.0833)"><g fill="none" stroke="#1B0E2E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
     <rect x="3" y="3" width="18" height="18" rx="3.5"/>
     <path d="M8 10.5v6"/>
-    <circle cx="8" cy="7.5" r="0.9" fill="#1E0B0C" stroke="none"/>
+    <circle cx="8" cy="7.5" r="0.9" fill="#1B0E2E" stroke="none"/>
     <path d="M12 16.5v-6"/>
     <path d="M12 12.5a2.5 2.5 0 0 1 5 0v4"/>
   </g></g>
     </g>
     <g class="fade" style="animation-delay:0.26s">
-      <text x="82" y="40" font-size="15" font-weight="700" fill="#1E0B0C">LinkedIn</text>
-      <text x="82" y="60" font-size="11.5" font-weight="400" fill="#7A5E5A">/in/nitin864</text>
+      <text x="82" y="40" font-size="15" font-weight="700" fill="#1B0E2E">LinkedIn</text>
+      <text x="82" y="60" font-size="11.5" font-weight="400" fill="#6B5882">/in/nitin864</text>
     </g>
-    <rect class="pop" style="animation-delay:0.15s" x="274" y="16" width="8" height="8" rx="1.8" fill="#F08A80"/><rect class="pop" style="animation-delay:0.25s" x="262" y="16" width="8" height="8" rx="1.8" fill="#E1141A"/><rect class="pop" style="animation-delay:0.35s" x="250" y="16" width="8" height="8" rx="1.8" fill="#F7C6BF"/>
+    <rect class="pop" style="animation-delay:0.15s" x="274" y="16" width="8" height="8" rx="1.8" fill="#B07EE8"/><rect class="pop" style="animation-delay:0.25s" x="262" y="16" width="8" height="8" rx="1.8" fill="#7C3AED"/><rect class="pop" style="animation-delay:0.35s" x="250" y="16" width="8" height="8" rx="1.8" fill="#D4B8F0"/>
   
 </svg>

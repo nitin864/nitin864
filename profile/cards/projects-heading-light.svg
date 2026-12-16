@@ -52,15 +52,15 @@
     }
   </style>
   
-    <rect x="0.75" y="0.75" width="1278.5" height="70.5" rx="16" fill="#FBF3EC" stroke="#EAD3CC" stroke-width="1.5"/>
+    <rect x="0.75" y="0.75" width="1278.5" height="70.5" rx="16" fill="#F8F4FC" stroke="#E2D4F0" stroke-width="1.5"/>
     <g class="fade" style="animation-delay:0.05s">
-      <rect x="34" y="24" width="10" height="10" rx="2" fill="#F08A80"/>
-      <rect x="47" y="24" width="10" height="10" rx="2" fill="#E1141A"/>
-      <rect x="34" y="37" width="10" height="10" rx="2" fill="#9A0B10"/>
-      <rect x="47" y="37" width="10" height="10" rx="2" fill="#F7C6BF"/>
-      <text x="72" y="42" font-size="16" font-weight="700" fill="#1E0B0C">Featured Projects</text>
-      <text x="256" y="41" font-size="12.5" font-weight="400" fill="#7A5E5A">4 selected repositories &amp; research builds</text>
+      <rect x="34" y="24" width="10" height="10" rx="2" fill="#B07EE8"/>
+      <rect x="47" y="24" width="10" height="10" rx="2" fill="#7C3AED"/>
+      <rect x="34" y="37" width="10" height="10" rx="2" fill="#4C1D95"/>
+      <rect x="47" y="37" width="10" height="10" rx="2" fill="#D4B8F0"/>
+      <text x="72" y="42" font-size="16" font-weight="700" fill="#1B0E2E">Featured Projects</text>
+      <text x="256" y="41" font-size="12.5" font-weight="400" fill="#6B5882">4 selected repositories &amp; research builds</text>
     </g>
-    <rect class="pop" style="animation-delay:0.10s" x="1036" y="29" width="12" height="12" rx="2.5" fill="#F7C6BF"/><rect class="pop" style="animation-delay:0.16s" x="1053" y="29" width="12" height="12" rx="2.5" fill="#F08A80"/><rect class="pop" style="animation-delay:0.22s" x="1070" y="29" width="12" height="12" rx="2.5" fill="#E1141A"/><rect class="pop" style="animation-delay:0.28s" x="1087" y="29" width="12" height="12" rx="2.5" fill="#9A0B10"/><rect class="pop" style="animation-delay:0.34s" x="1104" y="29" width="12" height="12" rx="2.5" fill="#F7C6BF"/><rect class="pop" style="animation-delay:0.40s" x="1121" y="29" width="12" height="12" rx="2.5" fill="#F08A80"/><rect class="pop" style="animation-delay:0.46s" x="1138" y="29" width="12" height="12" rx="2.5" fill="#E1141A"/><rect class="pop" style="animation-delay:0.52s" x="1155" y="29" width="12" height="12" rx="2.5" fill="#9A0B10"/><rect class="pop" style="animation-delay:0.58s" x="1172" y="29" width="12" height="12" rx="2.5" fill="#F7C6BF"/><rect class="pop" style="animation-delay:0.64s" x="1189" y="29" width="12" height="12" rx="2.5" fill="#F08A80"/><rect class="pop" style="animation-delay:0.70s" x="1206" y="29" width="12" height="12" rx="2.5" fill="#E1141A"/><rect class="pop" style="animation-delay:0.76s" x="1223" y="29" width="12" height="12" rx="2.5" fill="#9A0B10"/>
+    <rect class="pop" style="animation-delay:0.10s" x="1036" y="29" width="12" height="12" rx="2.5" fill="#D4B8F0"/><rect class="pop" style="animation-delay:0.16s" x="1053" y="29" width="12" height="12" rx="2.5" fill="#B07EE8"/><rect class="pop" style="animation-delay:0.22s" x="1070" y="29" width="12" height="12" rx="2.5" fill="#7C3AED"/><rect class="pop" style="animation-delay:0.28s" x="1087" y="29" width="12" height="12" rx="2.5" fill="#4C1D95"/><rect class="pop" style="animation-delay:0.34s" x="1104" y="29" width="12" height="12" rx="2.5" fill="#D4B8F0"/><rect class="pop" style="animation-delay:0.40s" x="1121" y="29" width="12" height="12" rx="2.5" fill="#B07EE8"/><rect class="pop" style="animation-delay:0.46s" x="1138" y="29" width="12" height="12" rx="2.5" fill="#7C3AED"/><rect class="pop" style="animation-delay:0.52s" x="1155" y="29" width="12" height="12" rx="2.5" fill="#4C1D95"/><rect class="pop" style="animation-delay:0.58s" x="1172" y="29" width="12" height="12" rx="2.5" fill="#D4B8F0"/><rect class="pop" style="animation-delay:0.64s" x="1189" y="29" width="12" height="12" rx="2.5" fill="#B07EE8"/><rect class="pop" style="animation-delay:0.70s" x="1206" y="29" width="12" height="12" rx="2.5" fill="#7C3AED"/><rect class="pop" style="animation-delay:0.76s" x="1223" y="29" width="12" height="12" rx="2.5" fill="#4C1D95"/>
   
 </svg>

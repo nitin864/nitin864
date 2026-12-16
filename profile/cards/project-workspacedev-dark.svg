@@ -52,31 +52,31 @@
     }
   </style>
   
-    <rect x="0.75" y="0.75" width="628.5" height="238.5" rx="16" fill="#140A0B" stroke="#2E1A1C" stroke-width="1.5"/>
+    <rect x="0.75" y="0.75" width="628.5" height="238.5" rx="16" fill="#110B1A" stroke="#2A1D3D" stroke-width="1.5"/>
     <g class="fade" style="animation-delay:0.06s">
-      <rect x="30" y="27" width="14" height="14" rx="3" fill="#E1141A"/>
-      <text x="54" y="40" font-size="18" font-weight="700" fill="#FBF3EC">WorkSpaceDev</text>
+      <rect x="30" y="27" width="14" height="14" rx="3" fill="#9D6BFF"/>
+      <text x="54" y="40" font-size="18" font-weight="700" fill="#F8F4FC">WorkSpaceDev</text>
     </g>
-    <rect class="pop" style="animation-delay:0.10s" x="596" y="28" width="10" height="10" rx="2" fill="#FF5A5E"/><rect class="pop" style="animation-delay:0.18s" x="580" y="28" width="10" height="10" rx="2" fill="#5A0D12"/><rect class="pop" style="animation-delay:0.26s" x="564" y="28" width="10" height="10" rx="2" fill="#9A1218"/><rect class="pop" style="animation-delay:0.34s" x="548" y="28" width="10" height="10" rx="2" fill="#E1141A"/>
-    <text class="fade" style="animation-delay:0.20s" x="30" y="88" font-size="13.5" font-weight="400" fill="#A98F8B">Collaborative project management platform with</text>
-    <text class="fade" style="animation-delay:0.28s" x="30" y="112" font-size="13.5" font-weight="400" fill="#A98F8B">organization workspaces, role-based access control, and</text>
-    <text class="fade" style="animation-delay:0.36s" x="30" y="136" font-size="13.5" font-weight="400" fill="#A98F8B">real-time updates.</text>
+    <rect class="pop" style="animation-delay:0.10s" x="596" y="28" width="10" height="10" rx="2" fill="#D2B8FF"/><rect class="pop" style="animation-delay:0.18s" x="580" y="28" width="10" height="10" rx="2" fill="#3F1F6E"/><rect class="pop" style="animation-delay:0.26s" x="564" y="28" width="10" height="10" rx="2" fill="#6D35B8"/><rect class="pop" style="animation-delay:0.34s" x="548" y="28" width="10" height="10" rx="2" fill="#9D6BFF"/>
+    <text class="fade" style="animation-delay:0.20s" x="30" y="88" font-size="13.5" font-weight="400" fill="#A695BC">Collaborative project management platform with</text>
+    <text class="fade" style="animation-delay:0.28s" x="30" y="112" font-size="13.5" font-weight="400" fill="#A695BC">organization workspaces, role-based access control, and</text>
+    <text class="fade" style="animation-delay:0.36s" x="30" y="136" font-size="13.5" font-weight="400" fill="#A695BC">real-time updates.</text>
     <g class="fade" style="animation-delay:0.3s">
       <rect x="30" y="188" width="12" height="12" rx="3" fill="#EAB308"/>
-      <text x="50" y="199" font-size="13" font-weight="700" fill="#FBF3EC">JavaScript</text>
+      <text x="50" y="199" font-size="13" font-weight="700" fill="#F8F4FC">JavaScript</text>
     </g>
     <g class="fade" style="animation-delay:0.38s">
-        <rect x="160" y="182" width="77" height="26" rx="6" fill="#24100F" stroke="#2E1A1C" stroke-width="1"/>
-        <text x="198.3" y="199" text-anchor="middle" font-size="11.5" font-weight="400" fill="#FBF3EC">Node.js</text>
+        <rect x="160" y="182" width="77" height="26" rx="6" fill="#1E1330" stroke="#2A1D3D" stroke-width="1"/>
+        <text x="198.3" y="199" text-anchor="middle" font-size="11.5" font-weight="400" fill="#F8F4FC">Node.js</text>
       </g>
     <g class="fade" style="animation-delay:0.48s">
-        <rect x="244.6" y="182" width="77" height="26" rx="6" fill="#24100F" stroke="#2E1A1C" stroke-width="1"/>
-        <text x="282.9" y="199" text-anchor="middle" font-size="11.5" font-weight="400" fill="#FBF3EC">MongoDB</text>
+        <rect x="244.6" y="182" width="77" height="26" rx="6" fill="#1E1330" stroke="#2A1D3D" stroke-width="1"/>
+        <text x="282.9" y="199" text-anchor="middle" font-size="11.5" font-weight="400" fill="#F8F4FC">MongoDB</text>
       </g>
     <g class="fade" style="animation-delay:0.58s">
-        <rect x="329.2" y="182" width="92" height="26" rx="6" fill="#24100F" stroke="#2E1A1C" stroke-width="1"/>
-        <text x="375.3" y="199" text-anchor="middle" font-size="11.5" font-weight="400" fill="#FBF3EC">Socket.IO</text>
+        <rect x="329.2" y="182" width="92" height="26" rx="6" fill="#1E1330" stroke="#2A1D3D" stroke-width="1"/>
+        <text x="375.3" y="199" text-anchor="middle" font-size="11.5" font-weight="400" fill="#F8F4FC">Socket.IO</text>
       </g>
-    <text class="fade" style="animation-delay:0.55s" x="600" y="199" text-anchor="end" font-size="11" font-weight="400" fill="#A98F8B">repo -&gt;</text>
+    <text class="fade" style="animation-delay:0.55s" x="600" y="199" text-anchor="end" font-size="11" font-weight="400" fill="#A695BC">repo -&gt;</text>
   
 </svg>

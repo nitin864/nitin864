@@ -559,8 +559,8 @@ async function renderLanguagesCard(githubData, theme) {
 
   const langPalette =
     theme.mode === 'light'
-      ? ['#9A0B10', '#E1141A', '#F07C72', '#C97B63', '#7A5E5A', '#D6B8B0']
-      : ['#FF5A5E', '#E1141A', '#F08A80', '#D98A6C', '#A98F8B', '#5A2A2D'];
+      ? ['#4C1D95', '#7C3AED', '#A855F7', '#6366F1', '#8B7BA8', '#D4C4E8']
+      : ['#D2B8FF', '#9D6BFF', '#C084FC', '#818CF8', '#A695BC', '#432B63'];
 
   const gridCells = [];
   let cursor = 0;
@@ -658,9 +658,9 @@ async function renderStreakCard(githubData, theme) {
   }
 
   const streakHighlightFill =
-    theme.mode === 'dark' ? '#FF8084' : '#9A0B10';
+    theme.mode === 'dark' ? mixHex(theme.squares[4], '#FFFFFF', 0.16) : theme.squares[4];
   const streakPulseFill =
-    theme.mode === 'dark' ? '#FFB3B5' : '#E1141A';
+    theme.mode === 'dark' ? mixHex(theme.squares[4], '#FFFFFF', 0.45) : theme.squares[3];
 
   const streakCss = [];
   const calendarSquares = [];

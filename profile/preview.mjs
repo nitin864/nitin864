@@ -118,8 +118,8 @@ function renderPreviewHtml(config) {
       cursor: pointer;
     }
     button.active {
-      background: #e1141a;
-      border-color: #e1141a;
+      background: #7c3aed;
+      border-color: #7c3aed;
       color: #fff;
     }
     .stack {
@@ -157,7 +157,7 @@ function renderPreviewHtml(config) {
       width: 10px;
       height: 10px;
       border-radius: 2px;
-      background: #e1141a;
+      background: #7c3aed;
       display: inline-block;
     }
     .markdown-body {

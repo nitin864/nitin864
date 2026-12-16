@@ -52,10 +52,10 @@
     }
   </style>
   
-    <rect x="0.75" y="0.75" width="298.5" height="86.5" rx="16" fill="#140A0B" stroke="#2E1A1C" stroke-width="1.5"/>
+    <rect x="0.75" y="0.75" width="298.5" height="86.5" rx="16" fill="#110B1A" stroke="#2A1D3D" stroke-width="1.5"/>
     <g class="pop" style="animation-delay:0.32s">
-      <rect x="20" y="20" width="48" height="48" rx="10" fill="#24100F" stroke="#2E1A1C" stroke-width="1"/>
-      <g transform="translate(31, 31) scale(1.0833)"><g fill="none" stroke="#FBF3EC" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+      <rect x="20" y="20" width="48" height="48" rx="10" fill="#1E1330" stroke="#2A1D3D" stroke-width="1"/>
+      <g transform="translate(31, 31) scale(1.0833)"><g fill="none" stroke="#F8F4FC" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
     <circle cx="12" cy="12" r="9"/>
     <path d="M3.6 9h16.8"/>
     <path d="M3.6 15h16.8"/>
@@ -64,9 +64,9 @@
   </g></g>
     </g>
     <g class="fade" style="animation-delay:0.42s">
-      <text x="82" y="40" font-size="15" font-weight="700" fill="#FBF3EC">Portfolio</text>
-      <text x="82" y="60" font-size="11.5" font-weight="400" fill="#A98F8B">nitin-theta.vercel.app</text>
+      <text x="82" y="40" font-size="15" font-weight="700" fill="#F8F4FC">Portfolio</text>
+      <text x="82" y="60" font-size="11.5" font-weight="400" fill="#A695BC">nitin-theta.vercel.app</text>
     </g>
-    <rect class="pop" style="animation-delay:0.15s" x="274" y="16" width="8" height="8" rx="1.8" fill="#5A0D12"/><rect class="pop" style="animation-delay:0.25s" x="262" y="16" width="8" height="8" rx="1.8" fill="#9A1218"/><rect class="pop" style="animation-delay:0.35s" x="250" y="16" width="8" height="8" rx="1.8" fill="#E1141A"/>
+    <rect class="pop" style="animation-delay:0.15s" x="274" y="16" width="8" height="8" rx="1.8" fill="#3F1F6E"/><rect class="pop" style="animation-delay:0.25s" x="262" y="16" width="8" height="8" rx="1.8" fill="#6D35B8"/><rect class="pop" style="animation-delay:0.35s" x="250" y="16" width="8" height="8" rx="1.8" fill="#9D6BFF"/>
   
 </svg>

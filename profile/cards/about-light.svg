@@ -66,56 +66,56 @@
     }
   </style>
   
-    <rect x="0.75" y="0.75" width="1278.5" height="282.5" rx="16" fill="#FBF3EC" stroke="#EAD3CC" stroke-width="1.5"/>
+    <rect x="0.75" y="0.75" width="1278.5" height="282.5" rx="16" fill="#F8F4FC" stroke="#E2D4F0" stroke-width="1.5"/>
     <g class="fade" style="animation-delay:0.05s">
-      <rect x="34" y="24" width="12" height="12" rx="2.5" fill="#E1141A"/>
-      <text x="56" y="35" font-size="13" font-weight="700" fill="#7A5E5A">$ git log --graph --oneline --decorate</text>
-      <rect x="1196" y="25" width="10" height="10" rx="2" fill="#F7C6BF"/>
-      <rect x="1212" y="25" width="10" height="10" rx="2" fill="#F08A80"/>
-      <rect x="1228" y="25" width="10" height="10" rx="2" fill="#E1141A"/>
+      <rect x="34" y="24" width="12" height="12" rx="2.5" fill="#7C3AED"/>
+      <text x="56" y="35" font-size="13" font-weight="700" fill="#6B5882">$ git log --graph --oneline --decorate</text>
+      <rect x="1196" y="25" width="10" height="10" rx="2" fill="#D4B8F0"/>
+      <rect x="1212" y="25" width="10" height="10" rx="2" fill="#B07EE8"/>
+      <rect x="1228" y="25" width="10" height="10" rx="2" fill="#7C3AED"/>
     </g>
-    <line x1="34" y1="54" x2="1246" y2="54" stroke="#EAD3CC" stroke-width="1"/>
-    <rect class="branch-line" x="50.5" y="86" width="3" height="144" rx="1.5" fill="#F08A80"/>
+    <line x1="34" y1="54" x2="1246" y2="54" stroke="#E2D4F0" stroke-width="1"/>
+    <rect class="branch-line" x="50.5" y="86" width="3" height="144" rx="1.5" fill="#B07EE8"/>
     <g>
-        <rect class="pop" style="animation-delay:0.25s" x="46" y="77" width="12" height="12" rx="2.5" fill="#9A0B10"/>
+        <rect class="pop" style="animation-delay:0.25s" x="46" y="77" width="12" height="12" rx="2.5" fill="#4C1D95"/>
         
         <g class="fade" style="animation-delay:0.33s">
-          <text x="88" y="88" font-size="13" font-weight="700" fill="#E1141A">fcaf6c8</text>
-          <rect x="160" y="72" width="124" height="22" rx="5" fill="#F1E2DD" stroke="#E1141A" stroke-width="1"/>
-           <text x="222" y="87" text-anchor="middle" font-size="11.5" font-weight="700" fill="#E1141A">(HEAD -&gt; main)</text>
-          <text x="294" y="88" font-size="13" font-weight="400" fill="#1E0B0C">Building AeroSentinel, an aerospace predictive-maintenance ML system using Python and FastAPI.</text>
-          <text x="1234" y="88" text-anchor="end" font-size="12.5" font-weight="400" fill="#7A5E5A">2026-12</text>
+          <text x="88" y="88" font-size="13" font-weight="700" fill="#7C3AED">fcaf6c8</text>
+          <rect x="160" y="72" width="124" height="22" rx="5" fill="#EDE4F7" stroke="#7C3AED" stroke-width="1"/>
+           <text x="222" y="87" text-anchor="middle" font-size="11.5" font-weight="700" fill="#7C3AED">(HEAD -&gt; main)</text>
+          <text x="294" y="88" font-size="13" font-weight="400" fill="#1B0E2E">Building AeroSentinel, an aerospace predictive-maintenance ML system using Python and FastAPI.</text>
+          <text x="1234" y="88" text-anchor="end" font-size="12.5" font-weight="400" fill="#6B5882">2026-12</text>
         </g>
       </g>
     <g>
-        <rect class="pop" style="animation-delay:0.60s" x="46" y="125" width="12" height="12" rx="2.5" fill="#E1141A"/>
-        <rect class="pop" style="animation-delay:0.45s" x="70" y="128" width="7" height="7" rx="1.5" fill="#F08A80"/>
-               <path class="fade" style="animation-delay:0.45s" d="M 73 92 L 73 132 L 58 132" fill="none" stroke="#F08A80" stroke-width="2" stroke-linecap="square"/>
+        <rect class="pop" style="animation-delay:0.60s" x="46" y="125" width="12" height="12" rx="2.5" fill="#7C3AED"/>
+        <rect class="pop" style="animation-delay:0.45s" x="70" y="128" width="7" height="7" rx="1.5" fill="#B07EE8"/>
+               <path class="fade" style="animation-delay:0.45s" d="M 73 92 L 73 132 L 58 132" fill="none" stroke="#B07EE8" stroke-width="2" stroke-linecap="square"/>
         <g class="fade" style="animation-delay:0.68s">
-          <text x="88" y="136" font-size="13" font-weight="700" fill="#E1141A">2f2f36a</text>
+          <text x="88" y="136" font-size="13" font-weight="700" fill="#7C3AED">2f2f36a</text>
           
-          <text x="160" y="136" font-size="13" font-weight="400" fill="#1E0B0C">Learning Java, Spring Boot, DSA, backend architecture, and machine learning fundamentals.</text>
-          <text x="1234" y="136" text-anchor="end" font-size="12.5" font-weight="400" fill="#7A5E5A">2026-10</text>
+          <text x="160" y="136" font-size="13" font-weight="400" fill="#1B0E2E">Learning Java, Spring Boot, DSA, backend architecture, and machine learning fundamentals.</text>
+          <text x="1234" y="136" text-anchor="end" font-size="12.5" font-weight="400" fill="#6B5882">2026-10</text>
         </g>
       </g>
     <g>
-        <rect class="pop" style="animation-delay:0.95s" x="46" y="173" width="12" height="12" rx="2.5" fill="#E1141A"/>
+        <rect class="pop" style="animation-delay:0.95s" x="46" y="173" width="12" height="12" rx="2.5" fill="#7C3AED"/>
         
         <g class="fade" style="animation-delay:1.03s">
-          <text x="88" y="184" font-size="13" font-weight="700" fill="#E1141A">cd89e8c</text>
+          <text x="88" y="184" font-size="13" font-weight="700" fill="#7C3AED">cd89e8c</text>
           
-          <text x="160" y="184" font-size="13" font-weight="400" fill="#1E0B0C">Delivered backend APIs, persistence features, and integrations during my Accesco Living internship.</text>
-          <text x="1234" y="184" text-anchor="end" font-size="12.5" font-weight="400" fill="#7A5E5A">2026-08</text>
+          <text x="160" y="184" font-size="13" font-weight="400" fill="#1B0E2E">Delivered backend APIs, persistence features, and integrations during my Accesco Living internship.</text>
+          <text x="1234" y="184" text-anchor="end" font-size="12.5" font-weight="400" fill="#6B5882">2026-08</text>
         </g>
       </g>
     <g>
-        <rect class="pop" style="animation-delay:1.30s" x="46" y="221" width="12" height="12" rx="2.5" fill="#E1141A"/>
+        <rect class="pop" style="animation-delay:1.30s" x="46" y="221" width="12" height="12" rx="2.5" fill="#7C3AED"/>
         
         <g class="fade" style="animation-delay:1.38s">
-          <text x="88" y="232" font-size="13" font-weight="700" fill="#E1141A">ea14302</text>
+          <text x="88" y="232" font-size="13" font-weight="700" fill="#7C3AED">ea14302</text>
           
-          <text x="160" y="232" font-size="13" font-weight="400" fill="#1E0B0C">Started programming in school; 3–4 years of hands-on development experience.</text>
-          <text x="1234" y="232" text-anchor="end" font-size="12.5" font-weight="400" fill="#7A5E5A">2022-04</text>
+          <text x="160" y="232" font-size="13" font-weight="400" fill="#1B0E2E">Started programming in school; 3–4 years of hands-on development experience.</text>
+          <text x="1234" y="232" text-anchor="end" font-size="12.5" font-weight="400" fill="#6B5882">2022-04</text>
         </g>
       </g>
   

@@ -7,7 +7,7 @@ function buildSevenShades(theme) {
   const [, s1, s2, s3, s4] = theme.squares;
   if (theme.mode === 'light') {
     // 7 shades ordered from darkest feature (hair/glasses/eyes) -> brightest highlight (skin/teeth)
-    const deepest = mixHex(s4, '#2A0204', 0.42);
+    const deepest = mixHex(s4, theme.text, 0.42);
     return [
       deepest,
       s4,

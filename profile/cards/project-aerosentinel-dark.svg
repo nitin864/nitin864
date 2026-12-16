@@ -52,31 +52,31 @@
     }
   </style>
   
-    <rect x="0.75" y="0.75" width="628.5" height="238.5" rx="16" fill="#140A0B" stroke="#2E1A1C" stroke-width="1.5"/>
+    <rect x="0.75" y="0.75" width="628.5" height="238.5" rx="16" fill="#110B1A" stroke="#2A1D3D" stroke-width="1.5"/>
     <g class="fade" style="animation-delay:0.06s">
-      <rect x="30" y="27" width="14" height="14" rx="3" fill="#E1141A"/>
-      <text x="54" y="40" font-size="18" font-weight="700" fill="#FBF3EC">AeroSentinel</text>
+      <rect x="30" y="27" width="14" height="14" rx="3" fill="#9D6BFF"/>
+      <text x="54" y="40" font-size="18" font-weight="700" fill="#F8F4FC">AeroSentinel</text>
     </g>
-    <rect class="pop" style="animation-delay:0.10s" x="596" y="28" width="10" height="10" rx="2" fill="#5A0D12"/><rect class="pop" style="animation-delay:0.18s" x="580" y="28" width="10" height="10" rx="2" fill="#9A1218"/><rect class="pop" style="animation-delay:0.26s" x="564" y="28" width="10" height="10" rx="2" fill="#E1141A"/><rect class="pop" style="animation-delay:0.34s" x="548" y="28" width="10" height="10" rx="2" fill="#FF5A5E"/>
-    <text class="fade" style="animation-delay:0.20s" x="30" y="88" font-size="13.5" font-weight="400" fill="#A98F8B">Aerospace predictive-maintenance research project</text>
-    <text class="fade" style="animation-delay:0.28s" x="30" y="112" font-size="13.5" font-weight="400" fill="#A98F8B">focused on remaining useful life estimation and anomaly</text>
-    <text class="fade" style="animation-delay:0.36s" x="30" y="136" font-size="13.5" font-weight="400" fill="#A98F8B">detection.</text>
+    <rect class="pop" style="animation-delay:0.10s" x="596" y="28" width="10" height="10" rx="2" fill="#3F1F6E"/><rect class="pop" style="animation-delay:0.18s" x="580" y="28" width="10" height="10" rx="2" fill="#6D35B8"/><rect class="pop" style="animation-delay:0.26s" x="564" y="28" width="10" height="10" rx="2" fill="#9D6BFF"/><rect class="pop" style="animation-delay:0.34s" x="548" y="28" width="10" height="10" rx="2" fill="#D2B8FF"/>
+    <text class="fade" style="animation-delay:0.20s" x="30" y="88" font-size="13.5" font-weight="400" fill="#A695BC">Aerospace predictive-maintenance research project</text>
+    <text class="fade" style="animation-delay:0.28s" x="30" y="112" font-size="13.5" font-weight="400" fill="#A695BC">focused on remaining useful life estimation and anomaly</text>
+    <text class="fade" style="animation-delay:0.36s" x="30" y="136" font-size="13.5" font-weight="400" fill="#A695BC">detection.</text>
     <g class="fade" style="animation-delay:0.3s">
       <rect x="30" y="188" width="12" height="12" rx="3" fill="#3572A5"/>
-      <text x="50" y="199" font-size="13" font-weight="700" fill="#FBF3EC">Python</text>
+      <text x="50" y="199" font-size="13" font-weight="700" fill="#F8F4FC">Python</text>
     </g>
     <g class="fade" style="animation-delay:0.38s">
-        <rect x="160" y="182" width="147" height="26" rx="6" fill="#24100F" stroke="#2E1A1C" stroke-width="1"/>
-        <text x="233.4" y="199" text-anchor="middle" font-size="11.5" font-weight="400" fill="#FBF3EC">Machine Learning</text>
+        <rect x="160" y="182" width="147" height="26" rx="6" fill="#1E1330" stroke="#2A1D3D" stroke-width="1"/>
+        <text x="233.4" y="199" text-anchor="middle" font-size="11.5" font-weight="400" fill="#F8F4FC">Machine Learning</text>
       </g>
     <g class="fade" style="animation-delay:0.48s">
-        <rect x="314.8" y="182" width="77" height="26" rx="6" fill="#24100F" stroke="#2E1A1C" stroke-width="1"/>
-        <text x="353.1" y="199" text-anchor="middle" font-size="11.5" font-weight="400" fill="#FBF3EC">FastAPI</text>
+        <rect x="314.8" y="182" width="77" height="26" rx="6" fill="#1E1330" stroke="#2A1D3D" stroke-width="1"/>
+        <text x="353.1" y="199" text-anchor="middle" font-size="11.5" font-weight="400" fill="#F8F4FC">FastAPI</text>
       </g>
     <g class="fade" style="animation-delay:0.58s">
-        <rect x="399.4" y="182" width="92" height="26" rx="6" fill="#24100F" stroke="#2E1A1C" stroke-width="1"/>
-        <text x="445.5" y="199" text-anchor="middle" font-size="11.5" font-weight="400" fill="#FBF3EC">Aerospace</text>
+        <rect x="399.4" y="182" width="92" height="26" rx="6" fill="#1E1330" stroke="#2A1D3D" stroke-width="1"/>
+        <text x="445.5" y="199" text-anchor="middle" font-size="11.5" font-weight="400" fill="#F8F4FC">Aerospace</text>
       </g>
-    <text class="fade" style="animation-delay:0.55s" x="600" y="199" text-anchor="end" font-size="11" font-weight="400" fill="#A98F8B">research</text>
+    <text class="fade" style="animation-delay:0.55s" x="600" y="199" text-anchor="end" font-size="11" font-weight="400" fill="#A695BC">research</text>
   
 </svg>
