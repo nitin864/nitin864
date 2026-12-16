@@ -12,7 +12,7 @@
   font-family: 'JetBrains Mono';
   font-style: normal;
   font-weight: 700;
-  src: url('data:font/woff2;base64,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') format('woff2');
+  src: url('data:font/woff2;base64,d09GMgABAAAAAAYUABAAAAAAC5QAAAW6AAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGiIbHhxaBmA/U1RBVEwAfBEICopwiGoLKgABNgIkA1AEIAWEJgcgDAcbSglRlDDSNLKfCZnKGMbyIxbM2eGKNVlTyMvK28HyZNFE8QM+Bv//Tdt9f7I5yQyldsVZIwBFtygwMkHuLhKPEaUa35vQ7eA96ye7bs6oHHfhpFTa7jo1ztm7e4Dw8UvxPHl7W12E0YS6AINRQHngiQRaLEEgP/8Lywz+fqVvNorWFiRDaI2XqvKuqQPoBMu76YvtB7kAPVK4Vbchrg10drLjgVYIVAEA40hEYjFJBCLgddkDWe3eKAyIAP8ACHizWF0HT0sPoV2FdUBb2CMl+VqWAqbrqKXKMAB0ovmxbagwW/NwVNe7zinALlsHYJ5crR3IMg1gSKWmcuPcAsCePp3h5+8zQspqfZD74QKb7Rvo00skYaCJkKFZZy7fRoD/Ms8itUiTHo5YqcOAPYYmOwfrAPax0Xeg6aofkNwWoAWVbrE+RgTGMKeIpIJOYEuIo/kcEEjrr8jvza1rl07zUG7N9bmCpEaiUEvQ5PkxQDPQC9YA2qI8KCBWC3LsWthtCYXhuIqhNYa96PZ1kunNmzatWxOqBnfv6Vmzcc4XXyAu//JLtPz55+DzTySlj8Cyj9Hyp4i8Atlnn6GFYMGFyDtvV2ty9MTnR9X8FUsM6DD9vDnjPcheZvjPP78T48/Z7qJB+QdufIfkzMlgXn7yxGexc79EFHafg+x9IThvXAK+EFhGtSdtH4fkUwcrIKPgzFq1BdA7+9Crn0Yt8iL7BSaaueYZiUWeYj/Nl1RbIVbgVALeMtQpIi7wZ2t3+Ex868yOy3LEzoyf8wKSv4iWn4fsORbesIzE0Z5Ataq0iaYBVZDJaAy9/n2U3elP7ZDMr4UqUXDhRLCYzXj82Vd5csvJH5Mkd9S+8uVo9LGXIPuYn0cTpddPxAbteXp4hZ3khpfbm+2OLD2yzK3SGYrqUFPUQftFOcp9rPzPE+zISpYG3zei6jWVaP5/zbw2A6bUUyFGF9aJpmly2PKyUXXH4cg2futCIzQ5NJ8l7MWjZZgXDXWKWNSrTyvGtse2ztcjk2NLJQp+GFwRZr2hUjx1NqYdN+ki/iMDvsPzy5l2OtY5vLJldGLWIVtkWMbAnan+VqnxwtygNeDlnttTOPKNeE339t7nuIDXGkk1hMtXUo3VEh6nz6HjOJagzqES4G2+xN3Z2P/YPU3Ylkwtamj7fnHnj2qj+dP9e0/cxg0urom73L5cNKNeqIS6raLqXoXaUN23ZxdvHxTWLng9wXKiCPlAIu7bcHnj8mtXr/208ekGmrqiAYa0cLCdiYk8M4xjToYXY5nDbTCkjhwzLLCj7LCQYxzO7GiuvUR/S46S39L6VOrtvbZ9+6h8iBiIVl/4/4XzT7vz0GXlq6twxsW2x3dcep7xMfX7t4u3wUSaOZzujYmME6NjhIOM0tKvnzjSc/G1DRXy6d6vzE56MgHJsuBIHWGJzs4CPjI7zroWndIaiZ+t1AXNZkGnuBqrkn65bWl6YbVYLtJvmBQ3TB+wcPvticlhhk9jNlsSs/DDU7Y4t//g0NT1CtObsHtjwHLTSQsYcvUTMtkT6uRHwEagH4hpbBjGZQALEIlmujdRQQAr9sjfOPP75fXjvyfOfQJw88kd15Bzv/nol7/H+f/323z3N2U+B4CgiiPWD3h/9fsAIu021QTMeXDCh5Hg8LDVq4GDAR5YEcEM7JjGFSMAXCvhg10ssS/G+pxjIChxNKbAuUdDIl1ek5jEucQpOkMSGbEiKehgF8eGyDUEVVokMYlzSS1VPD3rkIBFNRWCKpc2QVlBSlxGQU5em1tGG6tJUFDV4lNTVWPCqilLi8loails/pYUyYxEIIBhqcORLr16/GPcWGOITmPtzy/m1NQd1hTFxpgfL7JS0QUy62AwG9R0+kUZKWh3Rkcb5K+Jm5XSDt22trozexQGk1M4/L2OJLOUmgoMYa+YiHWdbql5/yEBMvm4/P9EOwA=') format('woff2');
 }
     svg {
       font-family: 'JetBrains Mono', monospace;
@@ -72,11 +72,7 @@
       <text x="52" y="35" font-size="14" font-weight="700" fill="#1B0E2E">GitHub Stats</text>
       <text x="52" y="54" font-size="11.5" font-weight="400" fill="#6B5882">log-scale block towers</text>
     </g>
-    <g class="fade" style="animation-delay:0.2s">
-    <rect x="504" y="20" width="98" height="22" rx="5" fill="#EDE4F7" stroke="#E2D4F0" stroke-width="1"/>
-    <rect x="511" y="27" width="8" height="8" rx="1.5" fill="#7C3AED"/>
-    <text x="524" y="35" font-size="10.5" font-weight="700" fill="#6B5882">Sample data</text>
-  </g>
+    
     <g>
         <rect x="66" y="272" width="64" height="14" rx="3" fill="#EDE4F7" fill-opacity="0.45"/>
         <rect x="66" y="254" width="64" height="14" rx="3" fill="#EDE4F7" fill-opacity="0.45"/>
@@ -98,7 +94,7 @@
         <rect class="drop" style="animation-delay:0.71s" x="66" y="146" width="64" height="14" rx="3" fill="#7C3AED"/>
         <rect class="drop" style="animation-delay:0.79s" x="66" y="128" width="64" height="14" rx="3" fill="#4C1D95"/>
         <rect class="drop" style="animation-delay:0.87s" x="66" y="110" width="64" height="14" rx="3" fill="#4C1D95"/>
-        <text class="fade" style="animation-delay:1.05s" x="98" y="100" text-anchor="middle" font-size="15" font-weight="700" fill="#1B0E2E">642</text>
+        <text class="fade" style="animation-delay:1.05s" x="98" y="100" text-anchor="middle" font-size="15" font-weight="700" fill="#1B0E2E">1,115</text>
         <text x="98" y="312" text-anchor="middle" font-size="12.5" font-weight="400" fill="#6B5882">Commits</text>
       </g>
     <g>
@@ -117,8 +113,7 @@
         <rect class="drop" style="animation-delay:0.45s" x="174" y="236" width="64" height="14" rx="3" fill="#D4B8F0"/>
         <rect class="drop" style="animation-delay:0.53s" x="174" y="218" width="64" height="14" rx="3" fill="#B07EE8"/>
         <rect class="drop" style="animation-delay:0.61s" x="174" y="200" width="64" height="14" rx="3" fill="#B07EE8"/>
-        <rect class="drop" style="animation-delay:0.69s" x="174" y="182" width="64" height="14" rx="3" fill="#B07EE8"/>
-        <text class="fade" style="animation-delay:0.87s" x="206" y="172" text-anchor="middle" font-size="15" font-weight="700" fill="#1B0E2E">38</text>
+        <text class="fade" style="animation-delay:0.79s" x="206" y="190" text-anchor="middle" font-size="15" font-weight="700" fill="#1B0E2E">40</text>
         <text x="206" y="312" text-anchor="middle" font-size="12.5" font-weight="400" fill="#6B5882">PRs</text>
       </g>
     <g>
@@ -133,11 +128,7 @@
         <rect x="282" y="128" width="64" height="14" rx="3" fill="#EDE4F7" fill-opacity="0.45"/>
         <rect x="282" y="110" width="64" height="14" rx="3" fill="#EDE4F7" fill-opacity="0.45"/>
         <rect class="drop" style="animation-delay:0.43s" x="282" y="272" width="64" height="14" rx="3" fill="#D4B8F0"/>
-        <rect class="drop" style="animation-delay:0.51s" x="282" y="254" width="64" height="14" rx="3" fill="#D4B8F0"/>
-        <rect class="drop" style="animation-delay:0.59s" x="282" y="236" width="64" height="14" rx="3" fill="#D4B8F0"/>
-        <rect class="drop" style="animation-delay:0.67s" x="282" y="218" width="64" height="14" rx="3" fill="#B07EE8"/>
-        <rect class="drop" style="animation-delay:0.75s" x="282" y="200" width="64" height="14" rx="3" fill="#B07EE8"/>
-        <text class="fade" style="animation-delay:0.93s" x="314" y="190" text-anchor="middle" font-size="15" font-weight="700" fill="#1B0E2E">19</text>
+        <text class="fade" style="animation-delay:0.61s" x="314" y="262" text-anchor="middle" font-size="15" font-weight="700" fill="#1B0E2E">1</text>
         <text x="314" y="312" text-anchor="middle" font-size="12.5" font-weight="400" fill="#6B5882">Issues</text>
       </g>
     <g>
@@ -154,10 +145,7 @@
         <rect class="drop" style="animation-delay:0.57s" x="390" y="272" width="64" height="14" rx="3" fill="#D4B8F0"/>
         <rect class="drop" style="animation-delay:0.65s" x="390" y="254" width="64" height="14" rx="3" fill="#D4B8F0"/>
         <rect class="drop" style="animation-delay:0.73s" x="390" y="236" width="64" height="14" rx="3" fill="#D4B8F0"/>
-        <rect class="drop" style="animation-delay:0.81s" x="390" y="218" width="64" height="14" rx="3" fill="#B07EE8"/>
-        <rect class="drop" style="animation-delay:0.89s" x="390" y="200" width="64" height="14" rx="3" fill="#B07EE8"/>
-        <rect class="drop" style="animation-delay:0.97s" x="390" y="182" width="64" height="14" rx="3" fill="#B07EE8"/>
-        <text class="fade" style="animation-delay:1.15s" x="422" y="172" text-anchor="middle" font-size="15" font-weight="700" fill="#1B0E2E">47</text>
+        <text class="fade" style="animation-delay:0.91s" x="422" y="226" text-anchor="middle" font-size="15" font-weight="700" fill="#1B0E2E">10</text>
         <text x="422" y="312" text-anchor="middle" font-size="12.5" font-weight="400" fill="#6B5882">Stars</text>
       </g>
     <g>
@@ -176,7 +164,8 @@
         <rect class="drop" style="animation-delay:0.87s" x="498" y="236" width="64" height="14" rx="3" fill="#D4B8F0"/>
         <rect class="drop" style="animation-delay:0.95s" x="498" y="218" width="64" height="14" rx="3" fill="#B07EE8"/>
         <rect class="drop" style="animation-delay:1.03s" x="498" y="200" width="64" height="14" rx="3" fill="#B07EE8"/>
-        <text class="fade" style="animation-delay:1.21s" x="530" y="190" text-anchor="middle" font-size="15" font-weight="700" fill="#1B0E2E">28</text>
+        <rect class="drop" style="animation-delay:1.11s" x="498" y="182" width="64" height="14" rx="3" fill="#B07EE8"/>
+        <text class="fade" style="animation-delay:1.29s" x="530" y="172" text-anchor="middle" font-size="15" font-weight="700" fill="#1B0E2E">48</text>
         <text x="530" y="312" text-anchor="middle" font-size="12.5" font-weight="400" fill="#6B5882">Repos</text>
       </g>
   
