@@ -874,6 +874,7 @@
     <rect class="pop wk19" x="829" y="182" width="12" height="12" rx="2.5" fill="#1E1330"/>
     <rect class="pop wk19" x="844" y="92" width="12" height="12" rx="2.5" fill="#3F1F6E"/>
     <rect class="pop wk19" x="844" y="107" width="12" height="12" rx="2.5" fill="#1E1330"/>
+    <rect class="pop wk19" x="844" y="122" width="12" height="12" rx="2.5" fill="#1E1330"/>
     <g class="fade" style="animation-delay:0.5s">
       <text x="64" y="225" font-size="11" font-weight="400" fill="#A695BC">Less</text>
       <rect x="100" y="215" width="12" height="12" rx="2.5" fill="#1E1330"/><rect x="116" y="215" width="12" height="12" rx="2.5" fill="#3F1F6E"/><rect x="132" y="215" width="12" height="12" rx="2.5" fill="#6D35B8"/><rect x="148" y="215" width="12" height="12" rx="2.5" fill="#9D6BFF"/><rect x="164" y="215" width="12" height="12" rx="2.5" fill="#D2B8FF"/>
@@ -885,15 +886,15 @@
         <rect x="890" y="72" width="356" height="58" rx="10" fill="#1E1330" stroke="#2A1D3D" stroke-width="1"/>
         <rect x="904" y="85" width="10" height="32" rx="2.5" fill="#6D35B8"/>
         <text x="924" y="96" font-size="11.5" font-weight="400" fill="#A695BC">Total Contributions</text>
-        <text x="924" y="116" font-size="11" font-weight="400" fill="#A695BC">Dec 21, 2025 – Dec 21, 2026</text>
+        <text x="924" y="116" font-size="11" font-weight="400" fill="#A695BC">Dec 21, 2025 – Dec 22, 2026</text>
         <text x="1232" y="107" text-anchor="end" font-size="18" font-weight="700" fill="#F8F4FC">1,170</text>
       </g>
     <g class="fade" style="animation-delay:0.67s">
         <rect x="890" y="140" width="356" height="58" rx="10" fill="#1E1330" stroke="#2A1D3D" stroke-width="1"/>
         <rect x="904" y="153" width="10" height="32" rx="2.5" fill="#9D6BFF"/>
         <text x="924" y="164" font-size="11.5" font-weight="400" fill="#A695BC">Current Streak</text>
-        <text x="924" y="184" font-size="11" font-weight="400" fill="#A695BC">Dec 20, 2026</text>
-        <text x="1232" y="175" text-anchor="end" font-size="18" font-weight="700" fill="#F8F4FC">1 days</text>
+        <text x="924" y="184" font-size="11" font-weight="400" fill="#A695BC">No active streak</text>
+        <text x="1232" y="175" text-anchor="end" font-size="18" font-weight="700" fill="#F8F4FC">0 days</text>
       </g>
     <g class="fade" style="animation-delay:0.89s">
         <rect x="890" y="208" width="356" height="58" rx="10" fill="#1E1330" stroke="#2A1D3D" stroke-width="1"/>
