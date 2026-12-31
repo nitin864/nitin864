@@ -94,7 +94,7 @@
         <rect class="drop" style="animation-delay:0.71s" x="66" y="146" width="64" height="14" rx="3" fill="#9D6BFF"/>
         <rect class="drop" style="animation-delay:0.79s" x="66" y="128" width="64" height="14" rx="3" fill="#D2B8FF"/>
         <rect class="drop" style="animation-delay:0.87s" x="66" y="110" width="64" height="14" rx="3" fill="#D2B8FF"/>
-        <text class="fade" style="animation-delay:1.05s" x="98" y="100" text-anchor="middle" font-size="15" font-weight="700" fill="#F8F4FC">1,081</text>
+        <text class="fade" style="animation-delay:1.05s" x="98" y="100" text-anchor="middle" font-size="15" font-weight="700" fill="#F8F4FC">1,084</text>
         <text x="98" y="312" text-anchor="middle" font-size="12.5" font-weight="400" fill="#A695BC">Commits</text>
       </g>
     <g>
